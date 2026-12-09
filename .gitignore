@@ -1,0 +1,12 @@
+# Dependencies & build caches
+node_modules/
+**/node_modules/
+__pycache__/
+*.pyc
+.remotion/
+.hyperframes/
+out/
+
+# OS & editor files
+.DS_Store
+Thumbs.db

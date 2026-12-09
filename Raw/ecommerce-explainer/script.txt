@@ -1,0 +1,22 @@
+# 🎬 How an E-commerce Website Actually Works
+
+**[0–4 sec | HOOK]**
+"Ever wondered what actually happens when you click Buy Now on an e-commerce website? It's more than just a button!"
+
+**[4–12 sec | FRONTEND]**
+"First, there's the frontend. It's everything you see — product images, prices, buttons, and the shopping cart. Built using HTML, CSS, and JavaScript."
+
+**[12–22 sec | BACKEND]**
+"But here's where the magic happens. When you click Buy Now, your request travels to the backend, which is powered by technologies like Node.js, Python, or Java."
+
+**[22–32 sec | DATABASE]**
+"The backend checks the database to see if the product is in stock, retrieves its price, and stores your order. Databases like PostgreSQL or MongoDB handle this data."
+
+**[32–42 sec | PAYMENT]**
+"Next, a payment gateway like Razorpay or Stripe securely processes your payment and confirms whether the transaction was successful."
+
+**[42–50 sec | ORDER PROCESSING]**
+"Once everything is confirmed, your order is created, the inventory is updated, and the seller starts preparing your package for delivery."
+
+**[50–55 sec | OUTRO]**
+"And that's how a simple Buy Now button connects an entire system! Follow for more tech explained simply."
